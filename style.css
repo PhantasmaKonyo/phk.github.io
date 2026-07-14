@@ -73,6 +73,27 @@ a:hover {
   border-radius: 8px;
   display: inline-block;
   text-decoration: none;
+  box-shadow: 0 0 0 rgba(126, 217, 87, 0);
+  transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.top-nav nav a:hover,
+.top-nav nav a:focus-visible {
+  background-color: #333;
+  color: var(--accent-color);
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28), 0 0 14px rgba(126, 217, 87, 0.18);
+}
+
+.top-nav nav a:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 3px;
+}
+
+.top-nav nav a:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.24);
 }
 
 .container {
